@@ -1,0 +1,54 @@
+{
+  "id": "/",
+  "name": "PROGAMING — متجر شحن الألعاب",
+  "short_name": "PROGAMING",
+  "description": "شحن فوري وتلقائي لستيم وببجي موبايل وإكس بوكس وبلايستيشن وبطاقات الألعاب الرقمية في ليبيا.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#07070f",
+  "theme_color": "#07070f",
+  "categories": ["games", "shopping"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    {
+      "src": "/img/screen-home.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "الصفحة الرئيسية — تصفّح بطاقات الألعاب"
+    },
+    {
+      "src": "/img/screen-wallet.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "المحفظة — شحن الرصيد وسحب الأرباح"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "المحفظة",
+      "short_name": "المحفظة",
+      "description": "شحن الرصيد وسحب الأرباح",
+      "url": "/#/wallet",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "طلباتي",
+      "short_name": "طلباتي",
+      "description": "أكوادك ومتابعة طلباتك",
+      "url": "/#/orders",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
